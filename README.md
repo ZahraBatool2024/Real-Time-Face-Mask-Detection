@@ -92,7 +92,7 @@ Required files for accurate face detection:
 ```
 Clone repository
 
-git clone https://github.com/your-username/face-mask-detection.git
+git clone https://github.com/ZahraBatool2024/face-mask-detection.git
 cd face-mask-detection
 
 Install dependencies
